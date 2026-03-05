@@ -7,7 +7,7 @@ A subconscious for Claude Code. A [Letta](https://letta.com) agent that watches 
 >
 > If you're looking for a coding agent that's memory-first, model agnostic, and fully open source, we recommend using [**Letta Code**](https://github.com/letta-ai/letta-code).
 
-![evil claude](assets/evil-claude.jpeg)
+![evil claude](evil-claude.jpeg)
 
 ## What Is This?
 
